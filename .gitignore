@@ -1,0 +1,9 @@
+﻿__pycache__/
+*.pyc
+uv.lock
+pyproject.toml
+Task - Junior AI Engineer/
+.venv/
+SkyGate/
+.env
+**/.env
